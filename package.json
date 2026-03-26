@@ -1,0 +1,21 @@
+{
+  "name": "gerenciadordetarefas",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx --watch src/server.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pedromachado-max/GerenciadorDeTarefas.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/pedromachado-max/GerenciadorDeTarefas/issues"
+  },
+  "homepage": "https://github.com/pedromachado-max/GerenciadorDeTarefas#readme"
+}
